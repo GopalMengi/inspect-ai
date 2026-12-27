@@ -1,0 +1,23 @@
+{
+  "dataset": "Synthetic aligned component images: 24 normal fit / 12 normal validation / 32 separate test images",
+  "results": [
+    {
+      "method": "template",
+      "images": 32,
+      "image_auroc": 0.80729,
+      "pixel_auroc": 1.0,
+      "threshold_accuracy": 0.53125,
+      "p50_ms": 0.647,
+      "p95_ms": 0.884
+    },
+    {
+      "method": "patch_memory",
+      "images": 32,
+      "image_auroc": 1.0,
+      "pixel_auroc": 0.99598,
+      "threshold_accuracy": 1.0,
+      "p50_ms": 2.427,
+      "p95_ms": 4.148
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Optional DINOv2 feature extraction. Install only on a machine with sufficient RAM.
+torch>=2.4,<3
+transformers>=4.45,<6

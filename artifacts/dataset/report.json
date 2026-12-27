@@ -1,0 +1,59 @@
+{
+  "dataset": "VisA / pcb1",
+  "source": "https://registry.opendata.aws/visa/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "modifications": "Images resized to 128\u00d7128; masks binarized and resized; selected held-out examples only",
+  "credit": "Zou et al., SPot-the-Difference (2022), VisA dataset",
+  "method": "patch_memory",
+  "method_description": "spatial statistical patch-memory; no neural-network fine-tuning",
+  "train_normal": 39,
+  "calibration_normal": 9,
+  "test": 80,
+  "image_auroc": 0.8425,
+  "pixel_auroc": 0.9679185007620408,
+  "threshold_accuracy": 0.7625,
+  "threshold": 0.08864193034172058,
+  "samples": [
+    {
+      "id": "s000",
+      "label": "normal",
+      "source_path": "pcb1/Data/Images/Normal/0892.JPG"
+    },
+    {
+      "id": "s001",
+      "label": "normal",
+      "source_path": "pcb1/Data/Images/Normal/0900.JPG"
+    },
+    {
+      "id": "s002",
+      "label": "normal",
+      "source_path": "pcb1/Data/Images/Normal/0648.JPG"
+    },
+    {
+      "id": "s003",
+      "label": "normal",
+      "source_path": "pcb1/Data/Images/Normal/0214.JPG"
+    },
+    {
+      "id": "s004",
+      "label": "anomaly",
+      "source_path": "pcb1/Data/Images/Anomaly/069.JPG"
+    },
+    {
+      "id": "s005",
+      "label": "anomaly",
+      "source_path": "pcb1/Data/Images/Anomaly/051.JPG"
+    },
+    {
+      "id": "s006",
+      "label": "anomaly",
+      "source_path": "pcb1/Data/Images/Anomaly/014.JPG"
+    },
+    {
+      "id": "s007",
+      "label": "anomaly",
+      "source_path": "pcb1/Data/Images/Anomaly/095.JPG"
+    }
+  ]
+}
